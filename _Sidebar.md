@@ -5,4 +5,4 @@
   + [单点登录](单点登录)
   + [用户信息中的令牌类型](用户信息中的令牌类型)
   + [自定义RestTemplate](自定义RestTemplate)
-  + [访问决策规则](Access-Decision-Rules)
+  + [访问决策规则](访问决策规则)
