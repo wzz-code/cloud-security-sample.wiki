@@ -5,10 +5,10 @@ SSO（和资源服务器）功能在内部使用 `OAuth2RestTemplate` 来提取�
 > 要在YAML中设置RSA键值，请使用“管道”连续标记将其分割到多行（“|”），并记住缩进键值（这是一个标准的YAML语言功能）。例：
 > ```yml
 > oauth2:
-> resource:
->   jwt:
->     keyValue: |
->       -----BEGIN PUBLIC KEY-----
->       MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC...
->       -----END PUBLIC KEY-----
+>   resource:
+>     jwt:
+>       keyValue: |
+>         -----BEGIN PUBLIC KEY-----
+>         MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC...
+>         -----END PUBLIC KEY-----
 > ```
