@@ -39,7 +39,7 @@ class Application {
 ##### application.yml
 
 ```java
-spring:
+security:
   oauth2:
     client:
       clientId: bd1c0a783ccdd1c9b9e4
@@ -54,7 +54,7 @@ spring:
 
 运行上面的应用程序，它会重定向到github进行授权。如果你已登录到github，你甚至不会注意到它已验证。这些凭据只有在您的应用程序在端口8080上运行时才有效。
 
-要限制客户端在获取访问令牌时请求的范围，您可以设置 `spring.oauth2.client.scope` （逗号分隔或YAML的数组）。
+要限制客户端在获取访问令牌时请求的范围，您可以设置 `security.oauth2.client.scope` （逗号分隔或YAML的数组）。
 
 默认情况下，作用域为空，它由授权服务决定默认值应该是什么，通常取决于它保存的客户端注册中的设置。
 
@@ -84,7 +84,7 @@ class Application {
 ##### application.yml
 
 ```yml
-spring:
+security:
   oauth2:
     resource:
       userInfoUri: https://api.github.com/user
